@@ -16,7 +16,9 @@ $$
 There are 21 members in this configuration and 12 joints <br>
 $$
 21=2(12)-3$$ This statement is true and therefore the truss confuiguration is rigid <br>
-intserting image here of force diagram <br>
+<img src="{{ '/assets/images/forcediagram.png' | relative_url }}" alt="forcediagram" width="400">
+<br>
+
 
 An additional requirement was that the configuration can withstand a max loading of 30 kN. Since the bridge is made up of two of these configurations, this truss has to withstand a max force of 15 kN. <br><br>
 To measure the distributed load of the truss, we use the equation 
