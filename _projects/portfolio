@@ -52,7 +52,12 @@ Using $A = b^2 - b(2-2t)^2$ with a thicknes of 2 mm, we get $93.75 = 8b - 16$ an
 
 <img src="{{ '/assets/images/dcphoto.png' | relative_url }}" alt="Truss configuration" width="400">
 
-We use 60mm for the outer width of the members
+We choose teh larger of the two values for our limit. We use 60mm for the outer width of the members.
+
+<img src="{{ '/assets/images/finalmath.png' | relative_url }}" alt="Truss configuration" width="400">
+
+Our design has a factor of safety of at least 2.0. This was achieved with members made of 6061-T6 aluminum with an outer width of 60 mm and a thickness of 2 mm. 
+
 
 
 
