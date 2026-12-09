@@ -45,19 +45,11 @@ We can use the equation $FoS = (σ_y)A/F$ to determine the area in each member. 
 
 $$A = 2(11250/240) = 93.75 mm^2$$
 
-<p>
-  <img src="assets/images/IMG0778.jpg" alt="First image"/>
-</p>
-
-<img src="assets/images/IMG0778.jpg">
-
 Using $A = b^2 - b(2-2t)^2$ with a thicknes of 2 mm, we get $93.75 = 8b - 16$ and that $b_[min] = 13.7 mm$
-
-![Calculating dimensions]({{ "/assets/images/dcphoto.png" | relative_url }}){: .inline-image-l}
 
 <br>
 
-<img src="{{ '/assets/images/IMG0778.jpg' | relative_url }}" alt="Truss configuration" width="400">
+<img src="{{ '/assets/images/dcphoto.png' | relative_url }}" alt="Truss configuration" width="400">
 
 
 
