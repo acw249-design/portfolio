@@ -1,0 +1,47 @@
+---
+layout: project
+title: Truss Portfolio Project
+description: Final portfolio project
+featured: true
+image: /assets/images/titledesign.jpg
+imagealt: Sketch of the 3D and 2D structures of the truss. 
+---
+
+We were asked to propose a suitable truss configuration that met the proper factor of safety, height, width, maximum vertical load. The proposed bridge has a span of 12 meters and a height of 2 meters, falling in the range of the requried demensions. 
+
+One of the requrements for this was that the truss configuration needed to be rigid. To analyze this, we use the equation <br>
+$$
+m=2j-3
+$$
+There are 21 members in this configuration and 12 joints <br>
+$$
+21=2(12)-3$$ This statement is true and therefore the truss confuiguration is rigid <br>
+intserting image here of force diagram <br>
+
+An additional requirement was that the configuration can withstand a max loading of 30 kN. Since the bridge is made up of two of these configurations, this truss has to withstand a max force of 15 kN. <br><br>
+To measure the distributed load of the truss, we use the equation 
+$$ w = (P/L)=(15/12) = 1.25 kN/m$$
+On the bottom of our truss, each member has a length of 2 m, so at each of the joints where there isn't a support, the load is 
+$$2(1.25) = 2.5 kN$$ 
+Using sum of moments, we can say that $$ΣM_A = 2.5(5)(6)-(B)(12)=0$$
+$$(B_y)= 75/6 = 6.25$$
+
+Using ΣF = 0, we determine that the net force at A is also 6.25 kN. Since the total downwards loading has to equal 15 kN and the truss has symmetry, we can determine that there is an additional 1.25 kN load acting down at A and B, and $A_y$ and $B_y$ are 7.5 kN. 
+<br><br>
+The material and dimensions of the members in this truss are requried to have a minimum factor of safety of 2.0 and have a maximum allowable deflection of 25mm. Additionally, we want to try and minimize the weight of the structure. 
+<br><br>
+Of the possible materials to use, I settled on 6061-T6 aluminum. This material was chosen due to its 
+
+This material has a young's modulus of 70,0000 GPA and a tensile yeilding strength of 240 MPa. Using a factor of safety of 2.0, 
+$$σ_(allow) = 240/2 = 120 MPa$$
+
+Using method of joints, we can determine that the force in member AH is 8.84 kN in compression. 
+ $$7.5 - 1.25 + F_[AH] sin(45) = 0$$
+ $$F_[AH] = -8.34 kN$$
+
+We continue with this with each joint and eventually get that members AB, BC, EF, and FG have a force of 6.25 in tension. Members CD and DE have a force of 11.25 in tension. Members HI, IJ, JK, and KL have 10 kN in compression. Members BH, DJ, and FL are in tension at 2.5 kN. CI and EK are zero force members. 
+<br>
+We can use the equation $FoS = (σ_y)A/F$ to determine the area in each member. We use F = 11.25 kN since it is the greatest force in all of the members. 
+
+$$A = 2(11250/240) = 93.75 mm^2)$$
+
