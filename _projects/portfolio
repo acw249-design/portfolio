@@ -43,7 +43,6 @@ We continue with this with each joint and eventually get that members AB, BC, EF
 <br>
 We can use the equation $FoS = (σ_y)A/F$ to determine the area in each member. We use F = 11.25 kN since it is the greatest force in all of the members. 
 
-$$A = 2(11250/240) = 93.75 mm^2)$$
+$$A = 2(11250/240) = 93.75 mm^2$$
 
-![Photo of old radio]({{ "/assets/images/old-radio.jpg" | relative_url }}){: .inline-image-l}
 
