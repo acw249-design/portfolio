@@ -57,5 +57,4 @@ Using $A = b^2 - b(2-2t)^2$ with a thicknes of 2 mm, we get $93.75 = 8b - 16$ an
 
 <br>
 
-![Truss configuration]({{ "/assets/images/IMG0778.jpg" | relative_url }})
-
+<img src="{{ '/assets/images/IMG0778.jpg' | relative_url }}" alt="Truss configuration" width="400">
