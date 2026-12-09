@@ -5,7 +5,7 @@ permalink: /cv/
 ---
 # Curriculum Vitae
 
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
+[Download my CV]({{ "/assets/2026 Anna Weise Resume.pdf" | relative_url }}) in PDF format.
 
 
 ---
