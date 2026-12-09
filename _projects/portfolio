@@ -3,10 +3,9 @@ layout: project
 title: Truss Portfolio Project
 description: Final portfolio project
 featured: true
-image: /assets/images/IMG_0778.jpg
+image: /assets/images/IMG0778.jpg
 imagealt: Sketch of the 3D and 2D structures of the truss. 
 ---
-
 We were asked to propose a suitable truss configuration that met the proper factor of safety, height, width, maximum vertical load. The proposed bridge has a span of 12 meters and a height of 2 meters, falling in the range of the requried demensions. 
 
 One of the requrements for this was that the truss configuration needed to be rigid. To analyze this, we use the equation <br>
@@ -52,6 +51,10 @@ Using $A = b^2 - b(2-2t)^2$ with a thicknes of 2 mm, we get $93.75 = 8b - 16$ an
 <br>
 
 <img src="{{ '/assets/images/dcphoto.png' | relative_url }}" alt="Truss configuration" width="400">
+
+We use 60mm for the outer width of the members
+
+
 
 
 
