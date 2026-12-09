@@ -53,4 +53,4 @@ $$A = 2(11250/240) = 93.75 mm^2$$
 
 Using $A = b^2 - b(2-2t)^2$ with a thicknes of 2 mm, we get $93.75 = 8b - 16$ and that $b_[min] = 13.7 mm$
 
-![Calculating dimensions]({{ "/assets/images/old-radio.jpg" | relative_url }}){: .inline-image-l}
+![Calculating dimensions]({{ "/assets/images/dcphoto.png" | relative_url }}){: .inline-image-l}
